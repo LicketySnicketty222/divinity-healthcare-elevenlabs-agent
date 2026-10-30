@@ -1,6 +1,8 @@
 # Divinity Healthcare Solutions — ElevenLabs AI Receptionist
 
-Production-ready ElevenLabs Conversational AI agent for **Divinity Healthcare Solutions, Inc.** — a home healthcare staffing and healthcare education training agency in Norcross, GA.
+An AI phone receptionist designed for **Divinity Healthcare Solutions, Inc.**, a home healthcare staffing and training agency in Norcross, GA, built on ElevenLabs Conversational AI.
+
+**Status:** design complete and ready to configure. The agent prompt, knowledge base, six tool specs, Twilio deployment plan, and 12 test scenarios are finished; the items in `missing-info-checklist.md` must be filled in before it takes live calls.
 
 ## What This Repo Contains
 
@@ -13,18 +15,6 @@ Production-ready ElevenLabs Conversational AI agent for **Divinity Healthcare So
 | `test-scenarios.md` | 12 test call scripts with expected behavior |
 | `missing-info-checklist.md` | Everything still needed before production launch |
 | `HANDOFF.md` | Current project state for handoff |
-
-## Verified Business Info
-
-| Field | Value |
-|---|---|
-| Business | Divinity Healthcare Solutions, Inc. |
-| Address | 3295 River Exchange Drive, Suite 561, Norcross, GA 30093 |
-| Phone | 470-669-2111 |
-| Email | fwells.divinityhc@gmail.com |
-| Website | www.divinityhealthcaresolutions.com |
-| Book Online | www.divinityhealthcaresolutions.com/book-online |
-| Facebook | facebook.com/divinityhealthcaresolutions |
 
 ## Quick Start
 
